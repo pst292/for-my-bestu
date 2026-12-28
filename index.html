@@ -3,131 +3,135 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>For My Bestu ♡</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Bestu 💗</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=DM+Sans:wght@400;600;700&display=swap');
 *{box-sizing:border-box}
-body{margin:0;background:#fff7f5;color:#775563;font-family:'DM Sans',sans-serif;text-align:center}
-nav{position:sticky;top:0;background:#fff0f4;padding:12px;display:flex;justify-content:center;flex-wrap:wrap;gap:5px;z-index:5}
-nav button{border:0;border-radius:20px;padding:9px;background:#f8dce5;color:#89596d;font-weight:bold}
-nav button.active{background:#c77d96;color:white}
-.page{display:none;min-height:85vh;padding:45px 20px;animation:fade .5s}
-.page.active{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-h1,h2{font-family:'Playfair Display',serif;color:#b66e89}
-h1{font-size:clamp(40px,9vw,65px)}
-h2{font-size:36px}
-p{line-height:1.9;font-size:15px}
-.card{background:white;padding:25px;border-radius:25px;max-width:650px;margin:25px auto;box-shadow:0 8px 30px #e9c4d2}
-.quote{font:italic 24px 'Playfair Display';color:#bf7892}
-.stickers{font-size:30px;margin:20px;line-height:2}
-button.next{background:#c77d96;color:white;border:0;border-radius:30px;padding:14px 25px;font-weight:bold;margin:15px;cursor:pointer}
-.tag{background:#f9e3eb;padding:10px 18px;border-radius:25px;display:inline-block}
-.photo{padding:30px;background:#fff0f5;border:2px dashed #d99bad;border-radius:20px;max-width:550px;margin:20px auto}
-.photo img{max-width:100%;max-height:350px;border-radius:15px}
-footer{padding:25px;color:#b88798}
+body{
+ margin:0;
+ min-height:100vh;
+ font-family:'Trebuchet MS',sans-serif;
+ text-align:center;
+ color:#87445e;
+ background:linear-gradient(135deg,#ffe1ec,#fff0f5,#f9dce9);
+ overflow-x:hidden;
+}
+header{padding:22px 10px 5px;font-size:23px;font-weight:bold;color:#d65b89}
+.decor{font-size:25px;margin:12px}
+.wrapper{max-width:650px;margin:auto;padding:15px}
+.page{
+ display:none;
+ min-height:440px;
+ padding:30px 23px;
+ border:2px solid #ffc3d8;
+ border-radius:30px;
+ background:rgba(255,255,255,.8);
+ box-shadow:0 10px 30px #c66b9030;
+}
+.page.active{display:flex;flex-direction:column;justify-content:center;animation:show .5s}
+h1{font-size:34px;color:#d95789}
+h2{font-size:26px;color:#d95789}
+p{font-size:17px;line-height:1.8}
+.sticker{font-size:30px;margin:10px}
+button{
+ border:0;
+ border-radius:30px;
+ padding:13px 25px;
+ margin:15px 5px;
+ background:#e879a3;
+ color:white;
+ font-size:16px;
+ cursor:pointer;
+}
+button:disabled{opacity:.4}
+#count{font-size:14px;margin-top:10px}
+footer{padding:20px;font-size:14px}
+.heart{position:fixed;pointer-events:none;opacity:.5;animation:float 6s infinite ease-in-out}
+@keyframes show{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
 </style>
 </head>
 <body>
-<nav>
-<button class="active" onclick="go(0)">♡ Home</button>
-<button onclick="go(1)">Our Bond</button>
-<button onclick="go(2)">New Year</button>
-<button onclick="go(3)">Dreams</button>
-<button onclick="go(4)">Journey</button>
-<button onclick="go(5)">Gallery</button>
-</nav>
+
+<div class="heart" style="top:15%;left:5%">💗</div>
+<div class="heart" style="top:65%;right:5%">🎀</div>
+<div class="heart" style="top:40%;left:88%">✨</div>
+
+<header>🎀 A Little Surprise For You 🎀</header>
+<div class="decor">🧸 💌 🌷 ✨ 💗</div>
+
+<div class="wrapper">
 
 <section class="page active">
-<div class="stickers">🎀 🧸 💗 ✨ 🌷</div>
-<p>✿ A LITTLE SURPRISE MADE WITH LOVE ✿</p>
-<h1>Happy New Year,<br><i>Bestu!</i> 💗</h1>
-<p>A fresh year, fresh memories, and a little surprise made just for you.</p>
-<div class="tag">New beginnings · Bestie magic ♡</div>
-<br><button class="next" onclick="go(1)">Open your surprise →</button>
-<div class="stickers">💌 🦋 🌸</div>
+ <div class="sticker">🎉 🥳 🎀</div>
+ <h1>Happy New Year, Bestu! 💗</h1>
+ <p>A new year, a new chapter, and a whole lot of beautiful memories waiting for us!</p>
+ <p>I'm so lucky to have you in my life. Here's to another year of our crazy bond, silly talks and endless laughter. ♡</p>
+ <div class="sticker">🧸 💖 ✨</div>
 </section>
 
 <section class="page">
-<div class="stickers">💌 🧸 💕</div>
-<h2>Our Bonding, Our Year</h2>
-<div class="card">
-<div class="quote">One year, countless little moments, and a bond I'll always be grateful for.</div>
-<p>Looking back at the past year, I'm genuinely happy that I got to share so many moments with you, Bestu. From our random conversations and silly laughs to the little things that only we understand, every moment has made our bond more special. Maybe the year wasn't perfect every single day, but having you as a part of it made so many days brighter. Thank you for being you, for all the memories, and for making our friendship feel so special. I hope this new year gives us even more reasons to laugh, make memories, and stay close. Here's to us and another beautiful year together. ♡</p>
-</div>
-<div class="stickers">🎀 🌸 💗</div>
-<button class="next" onclick="go(2)">Next →</button>
+ <div class="sticker">💌 🧸 🌸</div>
+ <h2>Our Beautiful Bond ♡</h2>
+ <p>Looking back at the past year, I'm genuinely happy that I got to share so many moments with you, Bestu. From our random conversations and silly laughs to the little things that only we understand, every moment has made our bond more special.</p>
+ <p>Maybe the year wasn't perfect every single day, but having you as a part of it made so many days brighter.</p>
+ <p>Thank you for being you, for all the memories, and for making our friendship feel so special. Here's to us and another beautiful year together. ♡</p>
 </section>
 
 <section class="page">
-<div class="stickers">🎉 🐻 🎀</div>
-<h2>Happy Happy Wala<br>New Yearrr!</h2>
-<div class="card">
-<div class="quote">To my Palalela Dulkar! 🥹💗</div>
-<p>May your year be full of happiness, crazy moments, unlimited smiles and everything your little heart wishes for. Stay the same pagal, cute and precious person. May we keep collecting silly jokes, unforgettable memories and reasons to laugh together. Love you, Bestuuu! 😭💕</p>
-<div class="quote">♡ ♡ ♡</div>
-</div>
-<div class="stickers">🎂 ✨ 💌</div>
-<button class="next" onclick="go(3)">Keep going →</button>
+ <div class="sticker">🎀 💗 🥹</div>
+ <h2>Happy Happy Wala New Yearrr!</h2>
+ <h1>To my Palalela Dulkar! 💕</h1>
+ <p>May this year fill your life with happiness, peace, laughter and countless beautiful surprises.</p>
+ <p>May you always have reasons to smile, people who love you, and moments that make your heart happy.</p>
+ <p>You deserve all the wonderful things life has to offer! 🧸</p>
 </section>
 
 <section class="page">
-<div class="stickers">🌷 ⭐ 🎀</div>
-<h2>A Year of Dreams!</h2>
-<div class="card">
-<div class="quote">I hope this is the year you make it all happen.</div>
-<p>And I genuinely hope that this year you achieve every single goal you've been working for. May all your efforts turn into success, all your dreams slowly become reality, and may you get everything your heart has been wishing for. Never doubt yourself, because I know you're capable of amazing things. I'll always be cheering for you, Bestu! 🥹💗</p>
-</div>
-<div class="stickers">🦋 💖 ✨</div>
-<button class="next" onclick="go(4)">A little more love →</button>
+ <div class="sticker">🌟 🌷 ✨</div>
+ <h2>Your Dreams & Goals 💗</h2>
+ <p>I hope you achieve every single goal you have and turn all your dreams into reality.</p>
+ <p>May your hard work turn into success, your efforts bring beautiful results, and may you never doubt yourself.</p>
+ <p>Always remember, I'll be cheering for you, Bestu. Believe in yourself. You've got this! ♡</p>
+ <div class="sticker">💖 🦋</div>
 </section>
 
 <section class="page">
-<div class="stickers">🧸 💗 🌟</div>
-<h2>My Kuchupuchuuu!</h2>
-<div class="card">
-<div class="quote">All the best for your journey! ✨</div>
-<p>I wish you all the success, happiness and courage for everything that's waiting for you. May your journey be beautiful, your hard work pay off, and may you always find reasons to smile. No matter where life takes you, keep believing in yourself and never stop chasing your dreams. I'll always be cheering for you, my Kuchupuchu! 🥹💗</p>
-<div class="quote">You got this, Bestuuu! ♡</div>
-</div>
-<div class="stickers">🎀 🌸 💌</div>
-<button class="next" onclick="go(5)">Our photo corner →</button>
+ <div class="sticker">🧸 🎀 💌</div>
+ <h1>My Kuchupuchuuu! 🥹</h1>
+ <h2>All the best for your journey! 💗</h2>
+ <p>A new journey means new opportunities, new experiences and new dreams. I hope every step takes you closer to everything you've wished for.</p>
+ <p>Stay strong, keep smiling and never stop believing in yourself.</p>
+ <p>I'll always be cheering for you, my Kuchupuchu! ♡</p>
+ <div class="sticker">🌷 💖 ✨</div>
+ <h2>Lots of love, Bestu! 🎀</h2>
 </section>
 
-<section class="page">
-<div class="stickers">📸 🌷 💞</div>
-<h2>Our Photo Corner</h2>
-<p>Choose a favourite photo of you two! ♡</p>
-<div class="photo" id="photoBox">
-<div style="font-size:45px">📷</div>
-<p>Your favourite memory goes here!</p>
-<input type="file" accept="image/*" onchange="preview(event)">
-</div>
-<div class="card">
-<div class="quote">New year, same us, and a million more memories to make.</div>
-<p>Stay lovely. Stay you. Keep shining, Bestu. Happy New Year! 💗</p>
-</div>
-<button class="next" onclick="go(0)">Back to the beginning ♡</button>
-</section>
+<div id="count">Page 1 of 5</div>
+<button id="prev" onclick="move(-1)" disabled>← Previous</button>
+<button id="next" onclick="move(1)">Next →</button>
 
-<footer>Made with ♡ especially for my Bestu 🎀</footer>
+</div>
+
+<footer>Made with endless love, just for you! 💗</footer>
 
 <script>
-function go(n){
-document.querySelectorAll('.page').forEach((p,i)=>p.classList.toggle('active',i===n));
-document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('active',i===n));
-window.scrollTo({top:0,behavior:'smooth'});
-}
-function preview(e){
-const f=e.target.files[0];
-if(!f)return;
-const r=new FileReader();
-r.onload=()=>{
-document.getElementById('photoBox').innerHTML=
+let current=0;
+const pages=document.querySelectorAll('.page');
+const prev=document.getElementById('prev');
+const next=document.getElementById('next');
+const count=document.getElementById('count');
 
-};
-r.readAsDataURL(f);
+function show(){
+ pages.forEach((p,i)=>p.classList.toggle('active',i===current));
+ prev.disabled=current===0;
+ next.disabled=current===pages.length-1;
+ count.textContent='Page '+(current+1)+' of '+pages.length;
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function move(step){
+ current=Math.max(0,Math.min(pages.length-1,current+step));
+ show();
 }
 </script>
 </body>
