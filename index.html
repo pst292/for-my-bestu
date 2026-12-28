@@ -125,7 +125,7 @@ if(!f)return;
 const r=new FileReader();
 r.onload=()=>{
 document.getElementById('photoBox').innerHTML=
-'<img src="'+r.result+'" alt="Our memory"><p>Our memory ♡</p><input type="file" accept="image/*" onchange="preview(event)">';
+
 };
 r.readAsDataURL(f);
 }
